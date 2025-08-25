@@ -20,7 +20,7 @@ class _SignUpPageState extends State<SignUpPage> {
     return Scaffold(
       body: Stack(
         children: [
-          // Background gradient
+
           Container(
             height: 300,
             decoration: const BoxDecoration(
@@ -32,7 +32,7 @@ class _SignUpPageState extends State<SignUpPage> {
             ),
           ),
 
-          // Custom "<" back button
+
           SafeArea(
             child: Padding(
               padding: const EdgeInsets.all(12.0),
@@ -52,7 +52,7 @@ class _SignUpPageState extends State<SignUpPage> {
             ),
           ),
 
-          // White card container
+
           Align(
             alignment: Alignment.bottomCenter,
             child: Container(
@@ -82,7 +82,7 @@ class _SignUpPageState extends State<SignUpPage> {
                       ),
                       const SizedBox(height: 30),
 
-                      // Name field
+
                       TextFormField(
                         decoration: InputDecoration(
                           labelText: "Name",
@@ -96,7 +96,7 @@ class _SignUpPageState extends State<SignUpPage> {
                       ),
                       const SizedBox(height: 20),
 
-                      // Email field
+
                       TextFormField(
                         decoration: InputDecoration(
                           labelText: "Email",
@@ -110,7 +110,7 @@ class _SignUpPageState extends State<SignUpPage> {
                       ),
                       const SizedBox(height: 20),
 
-                      // Password field
+
                       TextFormField(
                         obscureText: true,
                         decoration: InputDecoration(
@@ -125,7 +125,7 @@ class _SignUpPageState extends State<SignUpPage> {
                       ),
                       const SizedBox(height: 20),
 
-                      // Confirm Password field
+
                       TextFormField(
                         obscureText: true,
                         decoration: InputDecoration(
@@ -140,7 +140,7 @@ class _SignUpPageState extends State<SignUpPage> {
                       ),
                       const SizedBox(height: 30),
 
-                      // Sign Up button
+
                       ElevatedButton(
                         onPressed: () {
                           if (_formKey.currentState!.validate()) {
@@ -177,7 +177,7 @@ class _SignUpPageState extends State<SignUpPage> {
 
                       const SizedBox(height: 20),
 
-                      // Already have an account -> Sign In
+
                       Row(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [

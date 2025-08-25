@@ -18,7 +18,7 @@ class _SignInPageState extends State<SignInPage> {
     return Scaffold(
       body: Stack(
         children: [
-          // Background gradient
+
           Container(
             height: 300,
             decoration: const BoxDecoration(
@@ -30,13 +30,12 @@ class _SignInPageState extends State<SignInPage> {
             ),
           ),
 
-          // Back button with "<"
 SafeArea(
   child: Padding(
     padding: const EdgeInsets.all(12.0),
     child: GestureDetector(
       onTap: () {
-        Navigator.pop(context); // same functionality
+        Navigator.pop(context); 
       },
       child: const Text(
         "<",
@@ -50,7 +49,7 @@ SafeArea(
   ),
 ),
 
-          // White card container
+          
           Align(
             alignment: Alignment.bottomCenter,
             child: Container(
@@ -80,7 +79,7 @@ SafeArea(
                       ),
                       const SizedBox(height: 30),
 
-                      // Email field
+
                       TextFormField(
                         decoration: InputDecoration(
                           labelText: "Email",
@@ -94,7 +93,7 @@ SafeArea(
                       ),
                       const SizedBox(height: 20),
 
-                      // Password field
+
                       TextFormField(
                         obscureText: true,
                         decoration: InputDecoration(
@@ -109,7 +108,7 @@ SafeArea(
                       ),
                       const SizedBox(height: 30),
 
-                      // Sign In button
+
                       ElevatedButton(
                         onPressed: () {
                           if (_formKey.currentState!.validate()) {
@@ -137,7 +136,7 @@ SafeArea(
 
                       const SizedBox(height: 20),
 
-                      // Sign Up text link
+
                       Row(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
